@@ -22,6 +22,6 @@ export class AppConfig {
 
     public setTheme(theme: 'light' | 'dark') {
         this.theme = theme
-        this.eventManager.notify('CONFIG_CHANGE', `Tema alterado para ${theme}`)
+        this.eventManager.notify('CONFIGURACAO_ALTERADA', `Tema alterado para ${theme}`)
     }
 }
